@@ -1,0 +1,209 @@
+import { motion } from "motion/react";
+import { CheckCircle2, Shield, Users, Award, MapPin, Heart, Target } from "lucide-react";
+
+export default function About() {
+  return (
+    <div className="pt-20 bg-[#fafbfa]">
+      {/* Page Header */}
+      <section className="bg-gradient-to-r from-green-950 to-emerald-900 text-white py-24 relative overflow-hidden">
+        <div className="absolute inset-0 opacity-20 mix-blend-overlay">
+          <img 
+            src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=2000" 
+            alt="Farming field background" 
+            className="w-full h-full object-cover" 
+            referrerPolicy="no-referrer" 
+          />
+        </div>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+          <motion.div 
+            initial={{ opacity: 0, scale: 0.9 }}
+            animate={{ opacity: 1, scale: 1 }}
+            className="inline-block bg-white/10 backdrop-blur-md border border-white/20 px-5 py-2 rounded-full text-xs font-bold uppercase tracking-widest mb-6"
+          >
+            Our Roots
+          </motion.div>
+          <motion.h1 
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            className="text-4xl sm:text-6xl font-extrabold mb-6 tracking-tight leading-none text-white text-shadow"
+          >
+            We Started Because <br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-emerald-300">
+              Farmers Deserved Better.
+            </span>
+          </motion.h1>
+        </div>
+      </section>
+
+      {/* OUR STORY */}
+      <section className="py-24 bg-white border-b border-gray-150">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+            <motion.div
+              initial={{ opacity: 0, x: -30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+              className="space-y-6"
+            >
+              <h2 className="text-xs font-bold text-green-600 uppercase tracking-widest bg-green-50 px-3.5 py-1.5 rounded-full w-fit">Our Core Story</h2>
+              <h3 className="text-3xl sm:text-4.5xl font-black text-gray-950 tracking-tight leading-tight">Bridging the technology gap on the ground.</h3>
+              
+              <div className="text-gray-700 text-base sm:text-lg leading-relaxed space-y-4">
+                <p>
+                  Green View Agro Tech started with a simple belief — that farmers in our region deserve access to the same quality irrigation technology, protected farming structures, and renewable energy solutions that modern agriculture demands. We saw a gap between what was available and what was actually reaching the ground level. So we decided to bridge it ourselves.
+                </p>
+                <p>
+                  We are authorized dealers of <strong>Premier Irrigation Adritec Pvt. Ltd.</strong> and <strong>Jain Irrigation Systems Ltd.</strong> — two of the most respected names in irrigation manufacturing in India. Alongside that, we source equipment from other quality manufacturers like <strong>Netafim</strong> to make sure our clients always get the best fit for their field, not just whatever we have in stock.
+                </p>
+                <p>
+                  Over the years, we've grown from doing irrigation installations to building complete polyhouses and setting up solar pump systems. Today, we serve both individual farmers and private project clients — and we handle government subsidy-linked work as well, helping eligible farmers access schemes like PDMC without the usual headache.
+                </p>
+              </div>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+              className="relative"
+            >
+              <div className="absolute -top-6 -left-6 w-32 h-32 bg-green-50 rounded-full z-0" />
+              <img 
+                src="https://images.unsplash.com/photo-1595246140625-573b715d11dc?auto=format&fit=crop&q=80&w=1000" 
+                alt="On ground team talking" 
+                className="relative z-10 rounded-3xl shadow-xl border border-gray-150 w-full h-[450px] object-cover animate-fade-in"
+                referrerPolicy="no-referrer"
+              />
+              <div className="absolute -bottom-6 -right-6 bg-white p-6 rounded-2xl shadow-xl z-20 border border-gray-150 max-w-xs text-center hidden sm:block">
+                <div className="flex items-center justify-center gap-3 mb-2">
+                  <div className="bg-emerald-100 p-2 rounded-xl text-emerald-600">
+                    <Award className="w-5 h-5" />
+                  </div>
+                  <span className="text-xl font-extrabold text-gray-950">Approved</span>
+                </div>
+                <p className="text-xs text-gray-500 font-bold uppercase tracking-wider">Authorized Installer West Bengal</p>
+              </div>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* WHAT MAKES US DIFFERENT */}
+      <section className="py-24 bg-[#fafbfa] border-b border-gray-150">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-3xl mx-auto mb-16">
+            <span className="text-green-600 font-bold uppercase tracking-widest text-xs bg-green-50 px-4 py-1.5 rounded-full inline-block mb-4">Our Edge</span>
+            <h2 className="text-3xl sm:text-5xl font-black text-gray-900 tracking-tight leading-tight">What Makes Us Different</h2>
+            <p className="text-gray-600 text-lg mt-4 font-semibold">Four key pillars that define our relationship with farmers.</p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {/* Pillar 1 */}
+            <div className="bg-white border border-gray-150 rounded-3xl p-8 shadow-sm flex gap-6 items-start hover:border-green-300 hover:shadow-md transition-all">
+              <div className="bg-blue-50 text-blue-600 p-4 rounded-2xl shrink-0">
+                <Award className="w-6 h-6" />
+              </div>
+              <div>
+                <h4 className="text-xl font-bold text-gray-950 mb-2">We do the whole job.</h4>
+                <p className="text-gray-600 text-sm sm:text-base leading-relaxed">
+                  We don't hand you equipment and walk away. We survey the land, design the system, source the materials, build the structure, install everything, and make sure it's running right before we leave.
+                </p>
+              </div>
+            </div>
+
+            {/* Pillar 2 */}
+            <div className="bg-white border border-gray-150 rounded-3xl p-8 shadow-sm flex gap-6 items-start hover:border-emerald-300 hover:shadow-md transition-all">
+              <div className="bg-emerald-50 text-emerald-600 p-4 rounded-2xl shrink-0">
+                <Users className="w-6 h-6" />
+              </div>
+              <div>
+                <h4 className="text-xl font-bold text-gray-950 mb-2">Our team is our own.</h4>
+                <p className="text-gray-600 text-sm sm:text-base leading-relaxed">
+                  Our technicians are experienced, trained, and employed by us — not day laborers picked up for each job. That means actual accountability at every step.
+                </p>
+              </div>
+            </div>
+
+            {/* Pillar 3 */}
+            <div className="bg-white border border-gray-150 rounded-3xl p-8 shadow-sm flex gap-6 items-start hover:border-amber-300 hover:shadow-md transition-all">
+              <div className="bg-amber-50 text-amber-600 p-4 rounded-2xl shrink-0">
+                <Shield className="w-6 h-6" />
+              </div>
+              <div>
+                <h4 className="text-xl font-bold text-gray-950 mb-2">We work under government schemes.</h4>
+                <p className="text-gray-600 text-sm sm:text-base leading-relaxed">
+                  We understand how subsidy systems like PDMC work and we help farmers navigate the process so they actually benefit from what the government offers.
+                </p>
+              </div>
+            </div>
+
+            {/* Pillar 4 */}
+            <div className="bg-white border border-gray-150 rounded-3xl p-8 shadow-sm flex gap-6 items-start hover:border-indigo-300 hover:shadow-md transition-all">
+              <div className="bg-indigo-50 text-indigo-600 p-4 rounded-2xl shrink-0">
+                <MapPin className="w-6 h-6" />
+              </div>
+              <div>
+                <h4 className="text-xl font-bold text-gray-950 mb-2">We cover a wide geography.</h4>
+                <p className="text-gray-600 text-sm sm:text-base leading-relaxed">
+                  We operate across West Bengal and extend into neighbouring states, so if your land is near the border, we've likely worked there before.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* OUR MISSION */}
+      <section className="py-24 bg-white border-b border-gray-150">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="bg-green-900 rounded-3.5xl p-8 sm:p-16 text-white text-center shadow-xl relative overflow-hidden">
+            <div className="absolute inset-0 opacity-10 bg-[url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=1000')] bg-cover filter saturate-50 pointer-events-none" />
+            <div className="relative z-10 max-w-3xl mx-auto space-y-6">
+              <div className="bg-green-700 p-3.5 rounded-full w-fit mx-auto text-green-300">
+                <Target className="w-8 h-8" />
+              </div>
+              <h3 className="text-2xl sm:text-4xl font-extrabold tracking-tight">Our Mission</h3>
+              <p className="text-lg sm:text-2xl font-light leading-relaxed text-green-50">
+                "To make quality agricultural technology accessible — not just to large farms or well-connected clients, but to every farmer who needs it. We believe the right irrigation, the right structure, and the right water source can change the economics of a farm for generations."
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* VALUES */}
+      <section className="py-24 bg-[#fafbfa]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <span className="text-green-600 font-bold uppercase tracking-widest text-xs bg-green-50 px-4 py-1.5 rounded-full inline-block mb-4">Integrity First</span>
+          <h2 className="text-3xl sm:text-5xl font-black text-gray-900 tracking-tight mb-16">Our Core Values</h2>
+          
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            {[
+              { title: "Honesty", desc: "Honesty in what we recommend", icon: CheckCircle2, bg: "bg-green-100", text: "text-green-700" },
+              { title: "Quality", desc: "Quality in what we install", icon: Award, bg: "bg-blue-100", text: "text-blue-700" },
+              { title: "Commitment", desc: "Commitment to finishing what we start", icon: Shield, bg: "bg-amber-100", text: "text-amber-700" },
+              { title: "Respect", desc: "Respect for the farmer's investment", icon: Heart, bg: "bg-red-100", text: "text-red-700" }
+            ].map((value, idx) => (
+              <motion.div
+                key={value.title}
+                initial={{ opacity: 0, y: 15 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: idx * 0.1 }}
+                className="bg-white border border-gray-150 p-8 rounded-3xl shadow-sm hover:shadow-md transition-all flex flex-col items-center text-center"
+              >
+                <div className={`${value.bg} ${value.text} p-4 rounded-2xl mb-6`}>
+                  <value.icon className="w-7 h-7" />
+                </div>
+                <h4 className="text-xl font-extrabold text-gray-950 mb-3">{value.title}</h4>
+                <p className="text-gray-600 text-sm leading-relaxed">{value.desc}</p>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
